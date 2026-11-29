@@ -27,7 +27,8 @@
 
 ##### Edition LUMEN
 
-- Les Carnets de l'Apothicaire - Tome 8+ romans/light novel edition LUMEN
+- Les Carnets de l'Apothicaire - Tome 9+ romans/light novel edition LUMEN
+  - Tome 5 manquant 
 
 ##### Edition La-Novel (Editeur a déoposé le bilan...)
 
