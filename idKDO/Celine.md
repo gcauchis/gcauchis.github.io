@@ -16,6 +16,7 @@
 -  sterilisateur bocaux
 -  robot aspirateur
 -  batterie externe pour téléphone
+-  [projecteur intérieur](https://amzn.eu/d/0dmaNaJ5)
 
 ## Bijoux
 
