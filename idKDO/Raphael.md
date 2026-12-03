@@ -8,7 +8,7 @@
 - playmobil : véhicule avec remorque à chevaux
 - mini piano
 - jeu de construction magnétique geomag ou educamagnetics
-- [magic 3g light - vtech](https://amzn.eu/d/059ypHqg)
+- ~~[magic 3g light - vtech](https://amzn.eu/d/059ypHqg)~~
 
 ## Jeux société
 
@@ -16,6 +16,7 @@
 - ~~[Mon premier jeu de Bataille](https://www.avenuedesjeux.com/editions-auzou-mon-premier-jeu-de-bataille.157323.html#description-nav)~~
 - [Smart Games](https://www.smartgames.eu/fr/collection/jeux-préscolaires) (il a déjà les 3 petit cochons et le petit chaperon rouge)
   ex : [Lapin et Magicien](https://gamesbysmart.com/fr/lapin-et-magicien?_gl=1*1dmha6v*_up*MQ..*_gs*MQ..&gclid=CjwKCAiAlMHIBhAcEiwAZhZBUtHkumTk1aYB-X-qoVQXlPup96gDExBYG5ogVhfLHWORMlDiLNV4IBoCbeMQAvD_BwE)
+  - ~~Le loup et les 7 chevraux~~
 - docteur maboul
 
 ## Livres
