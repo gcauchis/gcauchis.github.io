@@ -81,6 +81,7 @@
 - Dominion
 - Aeon's End
 - Les Ruines Perdues de Narak
+- Schadenfreude
 
 ### Organiseur/Rangement de boite pour les Jeux de sociétés
 
