@@ -12,7 +12,7 @@
 - [Ascendance of a Bookworm : Part 5 Volume 1+](https://amzn.eu/d/8XvEJGj) [Part 5 Volume 2](https://amzn.eu/d/jcJGzZW) [Part 5 Volume 3](https://amzn.eu/d/bePvSwQ)
 - [The Saga of Tanya the Evil 6+](https://amzn.eu/d/7OaR80q) [List](https://www.amazon.fr/dp/B084S579PF?binding=paperback&ref=dbs_dp_sirpi)
 - [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship! 1+](https://amzn.eu/d/2dTK6kO) [2](https://amzn.eu/d/ebwKAzb) [3](https://amzn.eu/d/6y15BVs) [4](https://amzn.eu/d/bl94Q8U) [5](https://amzn.eu/d/90icnlV) [6](https://amzn.eu/d/ap5uSTx) [7](https://amzn.eu/d/1xg7MYZ)
-- [Death March to the Parallel World Rhapsody, Vol. 14+](https://amzn.eu/d/iOWsTjT) [15](https://amzn.eu/d/dyUJ5aX) [16](https://amzn.eu/d/aOXCwLF) [17](https://amzn.eu/d/7evaJus) [18](https://amzn.eu/d/5jH7XTp) [19](https://amzn.eu/d/6L55n54) [20](https://amzn.eu/d/dQifI4W) [21-preco](https://amzn.eu/d/dizSZ1k)
+- [Death March to the Parallel World Rhapsody, Vol. 17+](https://amzn.eu/d/7evaJus) [18](https://amzn.eu/d/5jH7XTp) [19](https://amzn.eu/d/6L55n54) [20](https://amzn.eu/d/dQifI4W) [21-preco](https://amzn.eu/d/dizSZ1k)
 - [7th Time Loop 4+](https://amzn.eu/d/0iqGFrM3) [List](https://www.amazon.fr/dp/B0B25F59YC?binding=paperback&ref=dbs_dp_sirpi)
 - [That Time I Got Reincarnated as a Slime, Vol. 9+](https://amzn.eu/d/d1o56R2) [10](https://amzn.eu/d/g745SYq) [11](https://amzn.eu/d/8pPaKJH)
 - [I'm the Evil Lord of an Intergalactic Empire! 1+](https://amzn.eu/d/hniOL6L) [2](https://amzn.eu/d/830vLDJ) [3](https://amzn.eu/d/d1o56R2)
@@ -27,7 +27,7 @@
 
 ##### Edition LUMEN
 
-- Les Carnets de l'Apothicaire - Tome 9+ romans/light novel edition LUMEN
+- Les Carnets de l'Apothicaire - Tome 10+ romans/light novel edition LUMEN
   - Tome 5 manquant 
 
 ##### Edition La-Novel (Editeur a déoposé le bilan...)
@@ -87,6 +87,12 @@
 
 - Terraforming mars
 
+### Jeux Switch 2
+
+- Tales of Arise - Beyond the Dawn Edition
+- Mario Kart World
+- Kirby Air Riders
+
 ### Jeux Switch 1
 
 - **FANTASY LIFE i : La voleuse de temps**
@@ -111,13 +117,7 @@
 - Eiyuden Chronicles - Hundred Heroes!
 
 ### Console
-
-- [SteamDeck](https://store.steampowered.com/steamdeck)
-- Switch 2 avec au choix
-  - **Fire Emblem: Fortune's Weave**
-  - Tales of Arise - Beyond the Dawn Edition
-  - Mario Kart World
-  - Kirby Air Riders
+ - [SteamDeck](https://store.steampowered.com/steamdeck)
 - Anbernic RG35XX Plus
 
 ### Jeux PC
@@ -174,8 +174,6 @@
 
 #### Ghibli
 
-- **Porco Rosso**
-- Kiki la petite sorcière
 - Le vent se lève
 - Le Tombeau des lucioles
 - Souvenirs goutte à goutte
@@ -195,7 +193,6 @@
 
 - Polos
 - **[Carks Rockie Walk GORE-TEX](https://www.clarks.com/fr-fr/rockie-walk-gore-tex/26173464-p?utm_source=google&utm_medium=cpc&utm_campaign=22642182138&utm_term=&utm_content=198438526052__m_797354372147_261734648090&gad_source=1&gad_campaignid=22642182138&gclid=Cj0KCQjw2MbPBhCSARIsAP3jP9yXZfoYZRGCj5r8mB5MW9Pg6jKVFSHnRcJb8C6UcBup_DSc176n8CYaApndEALw_wcB) en 45**
-- Pyjama d'été
 - Zipped hoodie (style qwertee ou teeturtle)
 
 ## Accessoires
