@@ -87,13 +87,15 @@
 
 - Terraforming mars
 
-### Jeux Switch 2
+### Jeux Switch
+
+#### 2
 
 - Tales of Arise - Beyond the Dawn Edition
 - Mario Kart World
 - Kirby Air Riders
 
-### Jeux Switch 1
+#### 1
 
 - **FANTASY LIFE i : La voleuse de temps**
 - [Star Wars : Heritage Pack](https://amzn.eu/d/0j3dLPPC)
