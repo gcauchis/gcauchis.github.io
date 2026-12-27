@@ -97,7 +97,6 @@
 
 #### 1
 
-- **FANTASY LIFE i : La voleuse de temps**
 - [Star Wars : Heritage Pack](https://amzn.eu/d/0j3dLPPC)
 - Final Fantasy Resonance
 - Triangle strategy
