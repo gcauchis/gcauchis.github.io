@@ -91,6 +91,7 @@
 
 #### 2
 
+- Final Fantasy Resonance
 - Tales of Arise - Beyond the Dawn Edition
 - Mario Kart World
 - Kirby Air Riders
@@ -98,7 +99,6 @@
 #### 1
 
 - [Star Wars : Heritage Pack](https://amzn.eu/d/0j3dLPPC)
-- Final Fantasy Resonance
 - Triangle strategy
 - Octopath traveler II
 - Metal Slug Tactics
